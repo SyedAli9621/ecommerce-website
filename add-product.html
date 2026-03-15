@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Add Product</title>
+</head>
+
+<body>
+
+<h2>Add Product</h2>
+
+<input id="name" placeholder="Product Name"><br><br>
+
+<input id="price" placeholder="Price"><br><br>
+
+<input id="image" placeholder="Image URL"><br><br>
+
+<button onclick="addProduct()">Add Product</button>
+
+<script>
+
+function addProduct(){
+
+fetch("http://localhost:3000/add-product",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+name:document.getElementById("name").value,
+price:document.getElementById("price").value,
+image:document.getElementById("image").value
+})
+
+})
+
+.then(res=>res.text())
+.then(data=>alert(data));
+
+}
+
+</script>
+
+</body>
+
+</html>

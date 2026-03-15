@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Products</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+.navbar{
+background:#333;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:50px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:200px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button{
+background:#ff6b6b;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2>Ecommerce Store 🛒</h2>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+
+<div class="products">
+
+<div class="card">
+<h3>Shoes</h3>
+<p>₹1999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>Watch</h3>
+<p>₹2999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>Headphones</h3>
+<p>₹1499</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+
+<script>
+
+function logout(){
+window.location.href="login.html"
+}
+
+</script>
+
+</body>
+</html>

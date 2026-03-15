@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Home</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+.navbar{
+background:#333;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar button{
+background:red;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.container{
+text-align:center;
+margin-top:80px;
+}
+
+.card{
+background:white;
+width:400px;
+margin:auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2>Ecommerce Website 🛒</h2>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Welcome 🎉</h1>
+
+<p>You have successfully logged in.</p>
+
+<p>Your account is stored in MongoDB.</p>
+
+</div>
+
+</div>
+
+<script>
+
+function logout(){
+window.location.href="login.html"
+}
+
+</script>
+
+</body>
+</html>
